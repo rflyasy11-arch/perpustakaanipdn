@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog - Perpustakaan IPDN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">PERPUSTAKAAN <span>IPDN</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="katalog.html" class="active">Katalog</a></li>
+            <li><a href="sirkulasi.html">Sirkulasi</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="https://perpustakaan.ipdn.ac.id" target="_blank" class="btn-admin">Admin ↗</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="section-box">
+        <h2 class="section-title">Katalog Referensi Buku Pemerintahan</h2>
+        <p style="margin-bottom: 15px;">Gunakan kolom pencarian di bawah ini untuk memfilter judul buku atau nama pengarang.</p>
+        
+        <input type="text" id="searchInput" class="search-bar" onkeyup="searchBooks()" placeholder="Cari judul buku atau nama pengarang...">
+
+        <div class="grid-3">
+            <!-- Buku 1 -->
+            <div class="card book-card">
+                <img src="Pengawasan-Pemerintahan.pdf" alt="Buku Ilmu Pemerintahan" class="book-cover">
+                <span class="badge">DDC: 320.1 / Tersedia</span>
+                <h3>Ilmu Pemerintahan</h3>
+                <p class="author"><strong>Pengarang:</strong> Prof. Drs. H.A.W. Widjaja</p>
+                <p><strong>Penerbit:</strong> Bumi Aksara (Jakarta)</p>
+                <p><strong>Deskripsi:</strong> Membahas konsep dasar ilmu pemerintahan, hubungan kekuasaan, otonomi daerah, serta tata kelola administrasi negara di Indonesia.</p>
+            </div>
+
+            <!-- Buku 2 -->
+            <div class="card book-card">
+                <img src="Organisasi-Pemerintahan.pdf" alt="Buku Ekologi Pemerintahan" class="book-cover">
+                <span class="badge">DDC: 351.07 / Tersedia</span>
+                <h3>Ekologi Pemerintahan</h3>
+                <p class="author"><strong>Pengarang:</strong> Prof. Dr. Sadu Wasistiono, M.S.</p>
+                <p><strong>Penerbit:</strong> IPDN Press (Jatinangor)</p>
+                <p><strong>Deskripsi:</strong> Mengkaji interaksi timbal balik antara sistem pemerintahan dengan lingkungan fisik, sosial, budaya, ekonomi, dan politik.</p>
+            </div>
+
+            <!-- Buku 3 -->
+            <div class="card book-card">
+                <img src="Pemerintah-dan-Pemerintahan-Indonesia-Sebuah-Bunga-Rampai.pdf" alt="Buku Kebijakan Publik" class="book-cover">
+                <span class="badge">DDC: 320.6 / Tersedia</span>
+                <h3>Kebijakan Publik: Teori, Proses, dan Studi Kasus</h3>
+                <p class="author"><strong>Pengarang:</strong> Dr. Riant Nugroho</p>
+                <p><strong>Penerbit:</strong> Elex Media Komputindo</p>
+                <p><strong>Deskripsi:</strong> Panduan komprehensif formulasi, implementasi, dan evaluasi kebijakan publik bagi aparatur pemerintahan dan akademisi.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN). Hak Cipta Dilindungi.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

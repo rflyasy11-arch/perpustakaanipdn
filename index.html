@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Perpustakaan IPDN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a<a href="index.html" class="logo">
+  <img src="logo.jpg" alt="Logo Perpustakaan IPDN" class="logo-img">
+  <span>PERPUSTAKAAN <span>IPDN</span></span>
+</a> </a>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="sirkulasi.html">Sirkulasi</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="https://lib.ipdn.ac.id/home/" target="_blank" class="btn-admin">Admin ↗</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Slide Gambar -->
+    <div class="slider-container">
+        <div class="slide active">
+            <img src="gedungdepan.jpg" alt="Ruang Baca Perpustakaan">
+            <div class="slide-caption">
+                <h2>Selamat Datang di Perpustakaan IPDN</h2>
+                <p>Pusat sumber informasi, literasi kepamongprajaan, dan referensi ilmu pemerintahan.</p>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="gerbang.jpg" alt="Koleksi Buku Pemerintahan">
+            <div class="slide-caption">
+                <h2>Koleksi Literatur Pemerintahan Lengkap</h2>
+                <p>Mendukung kegiatan pendidikan, penelitian, dan pengabdian masyarakat bagi Praja dan Civitas Akademika.</p>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="gedung.jpg" alt="Layanan Digital">
+            <div class="slide-caption">
+                <h2>Layanan Sirkulasi & Katalog Terpadu</h2>
+                <p>Akses informasi ketersediaan koleksi dan pencatatan peminjaman buku secara cepat dan akurat.</p>
+            </div>
+        </div>
+        <button class="prev" onclick="changeSlide(-1)">❮</button>
+        <button class="next" onclick="changeSlide(1)">❯</button>
+    </div>
+
+    <!-- Tujuan Perpustakaan IPDN -->
+    <section class="section-box">
+        <h2 class="section-title">Tujuan Perpustakaan IPDN</h2>
+        <p>Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN) hadir sebagai jantung informasi akademik untuk menunjang Tri Dharma Perguruan Tinggi serta pembentukan kader pemerintahan yang unggul. Adapun tujuan utama Perpustakaan IPDN meliputi:</p>
+        
+        <div class="grid-2">
+            <div class="card">
+                <h3>1. Mendukung Pendidikan & Pengajaran</h3>
+                <p>Menyediakan bahan pustaka dan sumber belajar berkualitas di bidang ilmu pemerintahan, kebijakan publik, hukum tata negara, dan manajemen pembangunan bagi seluruh Praja dan dosen.</p>
+            </div>
+            <div class="card">
+                <h3>2. Fasilitasi Penelitian Kepamongprajaan</h3>
+                <p>Menghimpun, melestarikan, dan menyebarluaskan karya ilmiah, skripsi, tesis, disertasi, serta hasil riset dosen sebagai rujukan pengembangan ilmu pemerintahan di Indonesia.</p>
+            </div>
+            <div class="card">
+                <h3>3. Penguatan Budaya Literasi Praja</h3>
+                <p>Menciptakan ruang baca yang kondusif serta layanan informasi modern guna menumbuhkan minat baca, daya kritis, dan wawasan kebangsaan calon aparatur sipil negara.</p>
+            </div>
+            <div class="card">
+                <h3>4. Layanan Informasi Berbasis Teknologi</h3>
+                <p>Mengembangkan sistem pengelolaan perpustakaan terintegrasi untuk memudahkan penelusuran katalog, transaksi sirkulasi, dan akses repositori digital secara efisien.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN). Hak Cipta Dilindungi.</p>
+</footer>
+
+<script src="scriptcoba.js"></script>
+</body>
+</html>
+</html>

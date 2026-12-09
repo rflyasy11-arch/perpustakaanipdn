@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sirkulasi - Perpustakaan IPDN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">PERPUSTAKAAN <span>IPDN</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="katalog.html">Katalog</a></li>
+            <li><a href="sirkulasi.html" class="active">Sirkulasi</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+            <li><a href="https://perpustakaan.ipdn.ac.id" target="_blank" class="btn-admin">Admin ↗</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="section-box">
+        <h2 class="section-title">Layanan Sirkulasi Peminjaman Buku</h2>
+        <p style="margin-bottom: 20px;">Silakan isi formulir di bawah ini untuk mencatat transaksi peminjaman koleksi Perpustakaan IPDN.</p>
+
+        <form id="sirkulasiForm">
+            <div class="grid-2">
+                <div class="form-group">
+                    <label for="npp">NPP / NIP Peminjam</label>
+                    <input type="text" id="npp" placeholder="Contoh: 34.0123" required>
+                </div>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap Praja / Dosen</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                    <label for="buku">Pilih Referensi Buku Pemerintahan</label>
+                    <select id="buku" required>
+                        <option value="">-- Pilih Judul Buku --</option>
+                        <option value="Ilmu Pemerintahan (Prof. Drs. H.A.W. Widjaja)">Ilmu Pemerintahan (Prof. Drs. H.A.W. Widjaja)</option>
+                        <option value="Ekologi Pemerintahan (Prof. Dr. Sadu Wasistiono, M.S.)">Ekologi Pemerintahan (Prof. Dr. Sadu Wasistiono, M.S.)</option>
+                        <option value="Kebijakan Publik (Dr. Riant Nugroho)">Kebijakan Publik (Dr. Riant Nugroho)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="tglPinjam">Tanggal Peminjaman</label>
+                    <input type="date" id="tglPinjam" required>
+                </div>
+            </div>
+            <button type="submit" class="btn-primary">Catat Peminjaman</button>
+        </form>
+
+        <h3 style="margin-top: 35px; color: var(--navy);">Daftar Transaksi Sirkulasi</h3>
+        <div style="overflow-x: auto;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>NPP / NIP</th>
+                        <th>Nama Peminjam</th>
+                        <th>Judul Buku</th>
+                        <th>Tanggal Pinjam</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelSirkulasi">
+                    <!-- Data otomatis dimuat oleh script.js -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN). Hak Cipta Dilindungi.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
